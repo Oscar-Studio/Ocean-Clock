@@ -1,0 +1,51 @@
+[
+  {
+    "seconds": 3,
+    "liveBytes": 22430174,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 13,
+    "liveBytes": 22564344,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 23,
+    "liveBytes": 22709428,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 33,
+    "liveBytes": 22772292,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 43,
+    "liveBytes": 22785404,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 53,
+    "liveBytes": 22781208,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  },
+  {
+    "seconds": 63,
+    "liveBytes": 22807200,
+    "geometries": 22,
+    "textures": 29,
+    "programs": 31
+  }
+]

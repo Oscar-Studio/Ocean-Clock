@@ -1,0 +1,136 @@
+:root {
+  color-scheme: dark;
+  font: 14px/1.45 system-ui, -apple-system, "PingFang SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  --glass: rgba(22,35,49,.67);
+  --hairline: rgba(223,241,255,.18);
+  --tint: #b8ddff;
+  --muted: #d2dfe8;
+}
+body { overflow: hidden; user-select: none; -webkit-user-select: none }
+[hidden] { display: none !important }
+body.idle { cursor: none }
+button,input,summary { color: inherit; font: inherit; -webkit-tap-highlight-color: transparent }
+button,summary,input[type=checkbox],input[type=range],input[type=color] { cursor: pointer }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 0; background: transparent; border: 0; border-radius: 9px; transition: background .16s }
+button:active { opacity: .7 }
+button:focus-visible,summary:focus-visible,input:focus-visible { outline: 2px solid var(--tint); outline-offset: 3px }
+a { color: inherit; text-underline-offset: 2px }
+button:hover { background-color: #fff1 }
+
+#clock { display: block; position: fixed; text-align: center; pointer-events: none; font-weight: 550; letter-spacing: .08em }
+#numerals { width: 100%; height: 100%; display: block; filter: drop-shadow(0 1px 2px #00132740) drop-shadow(0 3px 18px #00162b28) }
+#calendar { position: absolute; left: 0; bottom: 110%; width: 100%; text-shadow: 0 2px 5px #02203c80; white-space: nowrap }
+#credit { position: fixed; right: max(15px,env(safe-area-inset-right)); bottom: max(12px,env(safe-area-inset-bottom)); color: #f4f8ffbc; font-size: 11px; text-shadow: 0 1px 3px #031b30 }
+#prefs-button {
+  position: fixed; left: max(env(safe-area-inset-left),22px); bottom: max(env(safe-area-inset-bottom),22px);
+  background: #202c386b; backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+  width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--hairline);
+  transition: opacity .32s, background .2s; box-shadow: 0 2px 8px #09192922;
+}
+#prefs-button svg { width: 22px; height: 22px }
+#prefs-button:hover { background: var(--glass) }
+.idle #prefs-button:not(:focus-visible),body:has(#prefs[open]) #prefs-button { pointer-events: none; opacity: 0 }
+
+#prefs {
+  position: fixed; inset: auto auto max(env(safe-area-inset-bottom),20px) max(env(safe-area-inset-left),20px);
+  width: min(374px, 100vw - 40px); max-width: 100vw; max-height: calc(100dvh - 40px - env(safe-area-inset-bottom));
+  color: #fafdff; margin: 0; padding: 16px 0 0; border-radius: 26px; border: 1px solid #ffffff3b;
+  background: linear-gradient(120deg,#accfe811,transparent 60%),var(--glass);
+  backdrop-filter: saturate(140%) blur(38px); -webkit-backdrop-filter: saturate(140%) blur(38px);
+  box-shadow: 0 22px 80px #00102442,0 4px 12px #00102420,inset 0 1px 0 #fff1;
+  overflow: hidden;
+}
+#prefs[open] { display: flex; flex-direction: column; animation: appear .18s ease-out }
+#prefs::backdrop { background: transparent }
+@keyframes appear { from { opacity: 0; transform: translateY(5px) } }
+header { display: flex; align-items: center; justify-content: space-between; padding: 0 17px 13px 22px }
+h1 { font-size: 18px; font-weight: 620; margin: 0 }
+#close-prefs { width: 28px; height: 28px; border-radius: 50%; background: #ffffff16 }
+#close-prefs:focus-visible { outline: none; box-shadow: 0 0 0 1px #ffffff30 }
+#close-prefs:hover { background: #ffffff30 }
+nav.segments { margin: 0 18px; flex-shrink: 0 }
+.scroll { min-height: 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #fff3 transparent; overscroll-behavior: contain; padding: 12px 20px 16px }
+.segments { display: flex; gap: 2px; padding: 3px; background: #00122530; border-radius: 12px }
+.segments button { flex: 1; font-size: 13px; font-weight: 500; color: #eef5fa; padding: 6px 0; white-space: nowrap }
+.segments button[aria-pressed=true] { background: #f6fcff33; box-shadow: 0 1px 4px #08183112,inset 0 1px 0 #fff2; color: white }
+.segments button[aria-pressed=true]:hover { background: #fff4 }
+.setting,.option { display: flex; align-items: center; justify-content: space-between; min-height: 41px; gap: 10px }
+.option { min-height: 48px }
+.option .segments { width: 71% }
+.option .segments button { padding: 4px 0 }
+.segments[data-key=speed] button { font-size: 11px }
+hr { height: 1px; border: 0; margin: 8px 0; background: var(--hairline) }
+summary { display: flex; align-items: center; gap: 5px; min-height: 38px; font-weight: 550; list-style: none }
+summary::-webkit-details-marker { display: none }
+summary svg { width: 15px; color: var(--muted); transition: transform .18s }
+details[open] summary svg { transform: rotate(90deg) }
+.flat { background: #e6f4ff19; width: 100%; height: 36px; margin: 8px 0 }
+.flat:hover { background: #ffffff25 }
+
+.font-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin: 5px 0 9px }
+.font-grid button {
+  color: #e6edf3; font-size: 11px; display: grid; gap: 2px; padding: 8px 3px 5px;
+  border-radius: 14px; background: #e9f5ff0e; border: 1px solid #e5f3ff17;
+}
+.font-grid button:hover { background: #ffffff18 }
+.font-grid [aria-pressed=true] { color: var(--tint); border-color: var(--tint); background: #bce3ff1c }
+.font-grid canvas { display: block; width: 78px; max-width: 100%; height: 34px; object-fit: contain }
+.setting span { min-width: 4em }
+input { accent-color: var(--tint) }
+input[type=range] {
+  --fill: 0%;
+  flex: 1; min-width: 25px; margin: 0; height: 30px; appearance: none; -webkit-appearance: none;
+  background: linear-gradient(to right,var(--tint) var(--fill),#e0ecff44 var(--fill)) center / 100% 4px no-repeat;
+}
+input[type=range]::-webkit-slider-thumb { appearance: none; -webkit-appearance: none; background: white; width: 16px; height: 16px; border-radius: 50%; box-shadow: 0 1px 5px #001d3a3d }
+input[type=range]::-moz-range-thumb { border: 0; background: white; width: 16px; height: 16px; border-radius: 50% }
+output { color: var(--muted); min-width: 48px; text-align: right; font-size: 12px; font-variant-numeric: tabular-nums }
+details output { min-width: 72px }
+.custom output { color: var(--tint); font-weight: 600 }
+input[type=color] { width: 38px; height: 24px; border: 1px solid var(--hairline); padding: 0; background: transparent; border-radius: 8px }
+input[type=color]::-webkit-color-swatch-wrapper { padding: 0 }
+input[type=color]::-webkit-color-swatch { border: none; border-radius: 7px }
+input[type=checkbox] {
+  appearance: none; -webkit-appearance: none; width: 37px; height: 23px; margin: 0; background: #dae7f33d;
+  padding: 2px; border-radius: 12px; transition: background .2s;
+}
+input[type=checkbox]::before { display: block; content: ""; width: 19px; height: 19px; border-radius: 50%; background: white; box-shadow: 0 1px 4px #00152c33; transition: transform .18s }
+input[type=checkbox]:checked { background: #31bc75 }
+input[type=checkbox]:checked::before { transform: translateX(14px) }
+#place { font-size: 13px }
+#place-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 600 }
+#locate { color: var(--tint); white-space: nowrap; flex-shrink: 0; padding: 6px }
+#lookup { display: flex; gap: 8px; height: 36px }
+#lookup input { margin: 0; background: #07192a30; border: 1px solid var(--hairline); min-width: 0; flex: 1; border-radius: 10px; padding: 0 10px }
+#lookup input::placeholder { color: #f4faff99 }
+#lookup button { background: #effaff29; padding: 0 14px }
+#matches:not(:empty) { display: grid; gap: 4px; margin: 8px 0 }
+#matches button { background: #ffffff0c; min-height: 34px }
+#matches button:hover { background: #ffffff1c }
+p { color: var(--muted); font-size: 11px; margin: 8px 0; line-height: 1.6 }
+p:empty { display: none }
+#forecast { font-size: 12px; color: #f5faff }
+
+@media (max-width: 620px) {
+  #prefs {
+    inset: auto 0 max(env(safe-area-inset-bottom),10px); width: min(380px, 100vw - 20px); margin: 0 auto;
+    max-height: calc(47dvh - max(env(safe-area-inset-bottom),10px));
+  }
+  .scroll { padding: 10px 16px 14px }
+  .segments button { font-size: 12px }
+  #lookup input { font-size: 16px }
+}
+@media (max-width: 360px) {
+  .font-grid canvas { width: 66px }
+  .option { font-size: 13px; gap: 5px }
+  .segments[data-key=speed] button { font-size: 10px }
+}
+@media (max-height: 540px) {
+  #prefs { max-height: calc(100dvh - 24px); bottom: 12px; width: min(350px, 100vw - 20px); padding-top: 10px }
+  header { padding-bottom: 8px }
+}
+@media (prefers-reduced-motion: reduce) {
+  #prefs[open] { animation: none }
+  * { transition: none !important }
+}

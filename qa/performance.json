@@ -1,0 +1,276 @@
+{
+  "browser": "151.0.7922.34",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+  "viewport": [
+    1440,
+    810
+  ],
+  "samples": [
+    {
+      "quality": 0,
+      "frames": 335,
+      "elapsed": 4501,
+      "fps": 74.4,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 6.14,
+      "jsHeap": 42408349
+    },
+    {
+      "quality": 1,
+      "frames": 360,
+      "elapsed": 4501,
+      "fps": 80,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 12.04,
+      "jsHeap": 36991442
+    },
+    {
+      "quality": 2,
+      "frames": 319,
+      "elapsed": 4501,
+      "fps": 70.9,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 17.94,
+      "jsHeap": 56742768
+    },
+    {
+      "quality": 3,
+      "frames": 93,
+      "elapsed": 4503,
+      "fps": 20.7,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 23.62,
+      "jsHeap": 138513075
+    },
+    {
+      "quality": 0,
+      "frames": 68,
+      "elapsed": 951,
+      "fps": 71.5,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 26.1,
+      "jsHeap": 123797290
+    },
+    {
+      "quality": 1,
+      "frames": 72,
+      "elapsed": 950,
+      "fps": 75.8,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 28.45,
+      "jsHeap": 62601451
+    },
+    {
+      "quality": 2,
+      "frames": 67,
+      "elapsed": 952,
+      "fps": 70.4,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 30.76,
+      "jsHeap": 75399581
+    },
+    {
+      "quality": 3,
+      "frames": 22,
+      "elapsed": 952,
+      "fps": 23.1,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 33.19,
+      "jsHeap": 155670393
+    },
+    {
+      "quality": 0,
+      "frames": 61,
+      "elapsed": 951,
+      "fps": 64.2,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 35.56,
+      "jsHeap": 192001398
+    },
+    {
+      "quality": 1,
+      "frames": 64,
+      "elapsed": 951,
+      "fps": 67.3,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 37.93,
+      "jsHeap": 40236589
+    },
+    {
+      "quality": 2,
+      "frames": 68,
+      "elapsed": 951,
+      "fps": 71.5,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 40.3,
+      "jsHeap": 75098077
+    },
+    {
+      "quality": 3,
+      "frames": 20,
+      "elapsed": 951,
+      "fps": 21,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 42.59,
+      "jsHeap": 155406477
+    }
+  ],
+  "soak": [
+    {
+      "quality": 1,
+      "frames": 301,
+      "elapsed": 10001,
+      "fps": 30.1,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 53.79,
+      "jsHeap": 23569760
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10001,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 63.8,
+      "jsHeap": 23760308
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10001,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 73.8,
+      "jsHeap": 23827984
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10001,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 83.79,
+      "jsHeap": 24219388
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10001,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 93.8,
+      "jsHeap": 24488320
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10002,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 103.79,
+      "jsHeap": 24856624
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10000,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 113.8,
+      "jsHeap": 25160900
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10002,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 123.8,
+      "jsHeap": 24774412
+    },
+    {
+      "quality": 1,
+      "frames": 300,
+      "elapsed": 10000,
+      "fps": 30,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 133.8,
+      "jsHeap": 25045760
+    },
+    {
+      "quality": 1,
+      "frames": 301,
+      "elapsed": 10002,
+      "fps": 30.1,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 143.83,
+      "jsHeap": 25354556
+    },
+    {
+      "quality": 1,
+      "frames": 299,
+      "elapsed": 10001,
+      "fps": 29.9,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 153.8,
+      "jsHeap": 25572548
+    },
+    {
+      "quality": 1,
+      "frames": 301,
+      "elapsed": 10000,
+      "fps": 30.1,
+      "geometries": 20,
+      "textures": 29,
+      "programs": 29,
+      "time": 163.83,
+      "jsHeap": 23802272
+    }
+  ]
+}
