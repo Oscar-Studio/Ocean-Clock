@@ -18,11 +18,15 @@
 | --- | --- | --- | --- |
 | [![低](level-0.jpg)](level-0.jpg) | [![中](level-1.jpg)](level-1.jpg) | [![高](level-2.jpg)](level-2.jpg) | [![极致](level-3.jpg)](level-3.jpg) |
 
-| 标准 | 纤细 | 圆体 |
+## 时钟字形
+
+2026-12-23 更新六款字形及设置面板截图，时间固定为 17:38。上方场景和画质对比图保留首次验收时的字形。
+
+| 标准 | 圆体 | 镂版 |
 | --- | --- | --- |
-| [![标准](clock-font-1.jpg)](clock-font-1.jpg) | [![纤细](clock-font-2.jpg)](clock-font-2.jpg) | [![圆体](clock-font-3.jpg)](clock-font-3.jpg) |
-| 衬线 | 紧凑 | 方正 |
-| [![衬线](clock-font-4.jpg)](clock-font-4.jpg) | [![紧凑](clock-font-5.jpg)](clock-font-5.jpg) | [![方正](clock-font-6.jpg)](clock-font-6.jpg) |
+| [![标准](clock-font-1.jpg)](clock-font-1.jpg) | [![圆体](clock-font-2.jpg)](clock-font-2.jpg) | [![镂版](clock-font-3.jpg)](clock-font-3.jpg) |
+| 衬线 | 粗衬线 | 双线 |
+| [![衬线](clock-font-4.jpg)](clock-font-4.jpg) | [![粗衬线](clock-font-5.jpg)](clock-font-5.jpg) | [![双线](clock-font-6.jpg)](clock-font-6.jpg) |
 
 ## 高画质小浪抖动回归
 

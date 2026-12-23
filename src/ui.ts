@@ -36,6 +36,7 @@ export function createUI(): ClockUI {
   const clock = el<HTMLTimeElement>('clock')
   const digits = el<HTMLCanvasElement>('numerals')
   const previews = [...prefs.querySelectorAll<HTMLCanvasElement>('.font-grid canvas')]
+  previews.forEach((canvas, index) => draw(canvas, 180, index, '12', 'white'))
   const reflection: ClockUI['reflection'] = { canvas: document.createElement('canvas'), rect: [0, 0, 0, 0], version: 0 }
   // The WebGL texture has immutable storage. Vary its UV rectangle, never the bitmap dimensions.
   reflection.canvas.width = 768
@@ -59,7 +60,7 @@ export function createUI(): ClockUI {
     const landscape = innerWidth / innerHeight
     const desktop = Math.max(0, Math.min(1, (landscape - .65) / .75))
     const cx = .68 + .024 * desktop
-    const shape = ratio(settings.font, text)
+    const shape = ratio(text)
     const width = Math.min(innerWidth * (.49 - .074 * desktop), innerHeight * .94, innerHeight * .33 * shape) * settings.scale / 100
     const height = width / shape
     const bottom = .51 * innerHeight + .032 * height
@@ -92,7 +93,6 @@ export function createUI(): ClockUI {
     mirrored.drawImage(digits, 0, 0, 768, 320)
     reflection.rect = [left / innerWidth, top / innerHeight, width / innerWidth, height / innerHeight]
     reflection.version++
-    previews.forEach((canvas, index) => draw(canvas, 280, index, text, 'white'))
   }
   function localHour(now: Date) {
     return now.getHours() + now.getMinutes() / 60 + (now.getSeconds() + now.getMilliseconds() / 1000) / 3600

@@ -43,6 +43,8 @@ async function check(browser) {
         await page.waitForTimeout(500)
         await save('clock-settings')
         await page.setViewportSize(viewport)
+        // Wait for the resize handler to restore the clock after the wide capture.
+        await page.waitForFunction(() => document.querySelector('#clock').getBoundingClientRect().right < innerWidth)
       }
       await page.keyboard.press('Escape')
       assert.equal((await query()).font, i)
